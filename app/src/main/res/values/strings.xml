@@ -1,0 +1,142 @@
+<resources>
+    <string name="app_name">VaultScan</string>
+    <string name="tagline_encrypted">On-Device OCR • AES-256-GCM Local Vault</string>
+
+    <!-- Navigation -->
+    <string name="nav_vault">Vault</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_audit">Security</string>
+
+    <!-- Vault / Credential List Screen -->
+    <string name="vault_title">Stored Credentials</string>
+    <string name="vault_search_placeholder">Search by service name, username, or domain…</string>
+    <string name="vault_filter_by_service">Filter by Service</string>
+    <string name="vault_all_services">All Services</string>
+    <string name="vault_sort_service_asc">Service A–Z</string>
+    <string name="vault_sort_service_desc">Service Z–A</string>
+    <string name="vault_sort_recent">Recent</string>
+    <string name="vault_showing_results">Showing %1$d of %2$d credentials</string>
+    <string name="vault_empty_title">Your local vault is sealed &amp; ready</string>
+    <string name="vault_empty_subtitle">Scan Google Photos, PDFs, or paper documents on-device to detect logins and encrypt them locally with Android Keystore.</string>
+    <string name="vault_cta_scan">Start First Scan</string>
+    <string name="vault_cta_manual">Add Manually</string>
+    <string name="vault_all_categories">All</string>
+    <string name="vault_favorites_only">Pinned</string>
+    <string name="vault_aes_badge">AES-256-GCM</string>
+    <string name="vault_item_count">%1$d encrypted</string>
+    <string name="vault_no_matches">No matching credentials found</string>
+    <string name="vault_clear_filters">Clear filters</string>
+
+    <!-- Scanner Screen -->
+    <string name="scan_title">Credential Scanner</string>
+    <string name="scan_hero_title">Private On-Device Extraction</string>
+    <string name="scan_hero_subtitle">Images &amp; PDFs never leave your device. ML Kit extracts text locally and isolates usernames, passwords, PINs, and recovery keys.</string>
+    <string name="scan_google_photos_title">Google Photos &amp; Gallery</string>
+    <string name="scan_google_photos_desc">Batch-scan screenshots and photos from Google Photos or device gallery via zero-permission Photo Picker.</string>
+    <string name="scan_documents_title">Scan PDFs &amp; Documents</string>
+    <string name="scan_documents_desc">Import multi-page PDFs, router sheets, or welcome letters to locate account credentials automatically.</string>
+    <string name="scan_camera_title">Capture Paper Document</string>
+    <string name="scan_camera_desc">Photograph sticky notes, Wi-Fi router labels, or printed setup cards and discard the temp photo immediately.</string>
+    <string name="scan_text_title">Paste &amp; Parse Text</string>
+    <string name="scan_text_desc">Paste copied notes or messages to extract structured usernames and secrets directly into your vault.</string>
+    <string name="scan_recent_title">Recent Scan Sessions</string>
+    <string name="scan_in_progress">Scanning on-device with ML Kit OCR…</string>
+    <string name="scan_progress_detail">Processing item %1$d of %2$d</string>
+    <string name="scan_staging_title">Detected Credentials (%1$d)</string>
+    <string name="scan_staging_subtitle">Review and verify extracted fields before encrypting into your local database.</string>
+    <string name="scan_save_all">Encrypt &amp; Save Selected (%1$d)</string>
+    <string name="scan_discard_all">Discard</string>
+    <string name="scan_none_found_title">No credentials detected</string>
+    <string name="scan_none_found_desc">ML Kit extracted text, but no clear username/password patterns were matched. You can inspect raw text or add an entry manually.</string>
+    <string name="scan_view_raw_text">Inspect Raw OCR Text</string>
+
+    <!-- Detail & Editor -->
+    <string name="detail_title">Credential Record</string>
+    <string name="editor_new_title">Add Credential Manually</string>
+    <string name="editor_edit_title">Edit Credential</string>
+    <string name="editor_manual_banner_title">Direct Local Vault Entry</string>
+    <string name="editor_manual_banner_desc">Add credentials without scanning a document. All fields are encrypted with Android Keystore AES-256-GCM before saving.</string>
+    <string name="editor_quick_services">Quick Service Templates</string>
+    <string name="editor_section_core">Account Credentials</string>
+    <string name="editor_section_optional">Organization &amp; Notes (Optional)</string>
+    <string name="editor_pin_favorite">Pin to Favorites</string>
+    <string name="editor_pin_favorite_desc">Keep this credential pinned at the top of your vault.</string>
+    <string name="error_service_required">Service name is required.</string>
+    <string name="error_username_required">Username or email is required.</string>
+    <string name="error_password_required">Password is required.</string>
+    <string name="scan_manual_title">Add Credential Manually</string>
+    <string name="scan_manual_desc">Skip scanning and enter a service name, username, and password directly into your encrypted vault.</string>
+    <string name="field_service">Service Name</string>
+    <string name="field_username">Username or Email</string>
+    <string name="field_password">Password</string>
+    <string name="field_website">Website or Domain</string>
+    <string name="field_category">Category</string>
+    <string name="field_notes">Encrypted Notes</string>
+    <string name="action_save">Encrypt &amp; Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete Permanently</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_copy_username">Copy Username</string>
+    <string name="action_copy_password">Copy Secret</string>
+    <string name="action_copy_user_short">Copy User</string>
+    <string name="action_copy_pass_short">Copy Password</string>
+    <string name="action_copied_short">Copied</string>
+    <string name="action_generate_password">Generate Strong Password</string>
+    <string name="copied_sensitive">Copied securely — auto-clears in 30s</string>
+    <string name="copied_username">Username copied</string>
+    <string name="delete_confirm_title">Erase encrypted record?</string>
+    <string name="delete_confirm_body">This permanently removes the encrypted record from local storage and cannot be undone.</string>
+
+    <!-- Security / Audit Screen -->
+    <string name="security_title">Vault Security</string>
+    <string name="security_score_label">Vault Hygiene Score</string>
+    <string name="security_encryption_title">Hardware-Backed Encryption</string>
+    <string name="security_encryption_desc">Every username, password, URL, and note is individually encrypted via Android Keystore AES-256-GCM with unique 96-bit IVs before writing to Room SQLite.</string>
+    <string name="security_pin_lock">Master PIN Lock</string>
+    <string name="security_pin_lock_desc">Require a 4–6 digit PIN whenever VaultScan opens.</string>
+    <string name="security_biometric">Biometric Unlock</string>
+    <string name="security_biometric_desc">Use fingerprint or face unlock alongside your vault PIN.</string>
+    <string name="security_screen_shield">Screen Capture Shield</string>
+    <string name="security_screen_shield_desc">Block screenshots and hide vault preview in Recent Apps (FLAG_SECURE).</string>
+    <string name="security_clipboard_clear">Auto-Clear Clipboard (30s)</string>
+    <string name="security_clipboard_clear_desc">Automatically wipe copied passwords from clipboard after 30 seconds.</string>
+    <string name="security_theme_dark">Obsidian Dark Mode</string>
+    <string name="security_theme_dark_desc">Use high-contrast obsidian slate theme for low-glare reading.</string>
+    <string name="security_wipe_vault">Wipe Local Database</string>
+    <string name="security_wipe_desc">Permanently destroy all encrypted records and scan history on this device.</string>
+    <string name="security_lock_now">Lock Vault Now</string>
+
+    <!-- Lock Screen -->
+    <string name="lock_title">Vault Locked</string>
+    <string name="lock_subtitle">Enter your Master PIN or authenticate with biometrics to decrypt your local vault.</string>
+    <string name="lock_set_pin_title">Create Master PIN</string>
+    <string name="lock_set_pin_subtitle">Choose a 4-digit PIN to guard local vault access.</string>
+    <string name="lock_wrong_pin">Incorrect PIN. Try again.</string>
+    <string name="lock_use_biometric">Unlock with Biometrics</string>
+
+    <!-- CameraX Document Capture Screen -->
+    <string name="camera_title">Document Camera</string>
+    <string name="camera_badge_privacy">ON-DEVICE OCR • AUTO-SHRED</string>
+    <string name="camera_hint">Align credentials, router label, or document inside frame • Tap to focus</string>
+    <string name="camera_permission_title">Camera Access Needed</string>
+    <string name="camera_permission_body">VaultScan uses your camera solely to photograph paper documents and labels for on-device ML Kit OCR. Photos are never uploaded and temporary files are shredded immediately after scanning.</string>
+    <string name="camera_permission_grant">Grant Camera Access</string>
+    <string name="camera_permission_settings">Open App Settings</string>
+    <string name="camera_retake">Retake</string>
+    <string name="camera_process_ocr">Scan for Credentials</string>
+    <string name="camera_review_title">Confirm Document Capture</string>
+    <string name="camera_review_subtitle">Check that usernames and keys are legible before running on-device OCR.</string>
+    <string name="cd_capture_photo">Capture document photo</string>
+    <string name="cd_toggle_torch">Toggle flashlight</string>
+    <string name="cd_cycle_flash">Cycle flash mode</string>
+    <string name="cd_switch_camera">Switch camera lens</string>
+
+    <!-- Accessibility descriptions -->
+    <string name="cd_toggle_visibility">Toggle password visibility</string>
+    <string name="cd_toggle_favorite">Toggle pinned favorite</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_lock_vault">Lock vault</string>
+    <string name="cd_hero_banner">Optical document scanner illustration</string>
+    <string name="cd_empty_vault">Encrypted security vault illustration</string>
+    <string name="cd_clear_search">Clear search query</string>
+</resources>

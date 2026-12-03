@@ -1,0 +1,6 @@
+{
+  "name": "VaultScan",
+  "description": "Scan documents and Google Photos on-device for usernames and account credentials and organize them securely in an AES-256 encrypted local vault.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
